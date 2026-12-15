@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
-  "notes": "ALARM 2.0: 8 broni i ewolucje, awanse i karty, unik i zdolności, elity, trzy trudności, nowe fazy bossów, alarmy i zapasy",
+  "version": "3.0.0",
+  "notes": "ARSENAL 0.3: Agent Zbigniew, prolog Ostatnia transmisja, 12 modułów, rzadkość, synergie, legendy, katalog ARSENAŁ",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/2.0.0/Hangar04.pck",
-    "sha256": "48fbda7cbe83c6d364ddbdc07c737341d35e6f8b1a5246b2a81d7f4eadec8acf",
-    "size": 25799520
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/3.0.0/Hangar04.pck",
+    "sha256": "0bcbdbaec2584c51f6800d72259a935b48025cc28a992c8f4a5d0b75633789f0",
+    "size": 56056224
   }
 }
