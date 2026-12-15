@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "notes": "Pierwsze wydanie: intro, menu, misja PRZEJMIJ HANGAR.",
+  "version": "1.0.1",
+  "notes": "Bohater animowany w 8 kierunkach (widok wg kursora), bieg i cofanie w każdym kierunku.",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.0.0/Hangar04.pck",
-    "sha256": "f7b7b1c19ca8db80ced47c23317d73a9836dff093fbf58e2ac985ab0490bd3d3",
-    "size": 7967680
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.0.1/Hangar04.pck",
+    "sha256": "eedf11e9e77b2b11d9cb93aa974f6bbe9c249aae79ce4a23ef54a01fc85d2c8b",
+    "size": 9235152
   }
 }
