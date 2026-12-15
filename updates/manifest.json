@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "notes": "Poprawione kolizje budynków, skala postaci, teksturowane podłoże",
+  "version": "2.0.0",
+  "notes": "ALARM 2.0: 8 broni i ewolucje, awanse i karty, unik i zdolności, elity, trzy trudności, nowe fazy bossów, alarmy i zapasy",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.1.1/Hangar04.pck",
-    "sha256": "381ecff744d07458a89b4d3a52250fda244e221a2d669934936ac800aec2442d",
-    "size": 25581696
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/2.0.0/Hangar04.pck",
+    "sha256": "48fbda7cbe83c6d364ddbdc07c737341d35e6f8b1a5246b2a81d7f4eadec8acf",
+    "size": 25799520
   }
 }
