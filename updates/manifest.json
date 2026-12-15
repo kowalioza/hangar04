@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "notes": "Proceduralne lotnisko, nowi przeciwnicy i bossowie, zapis misji",
+  "version": "1.1.1",
+  "notes": "Poprawione kolizje budynków, skala postaci, teksturowane podłoże",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.1.0/Hangar04.pck",
-    "sha256": "eba2323cfacca3cd4eff9ec8dd287fb32645e874c3b82dcdabd1c08b3c27d489",
-    "size": 17967936
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.1.1/Hangar04.pck",
+    "sha256": "381ecff744d07458a89b4d3a52250fda244e221a2d669934936ac800aec2442d",
+    "size": 25581696
   }
 }

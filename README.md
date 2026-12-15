@@ -4,7 +4,7 @@ Nocna misja na płycie lotniska (Godot 4.3). Repozytorium służy do dystrybucji
 
 ## Instalacja
 
-Pobierz i uruchom [`installer/Hangar04_Setup_1.1.0.exe`](installer/Hangar04_Setup_1.1.0.exe).
+Pobierz i uruchom [`installer/Hangar04_Setup_1.1.1.exe`](installer/Hangar04_Setup_1.1.1.exe).
 Gra instaluje się w folderze użytkownika (`%LOCALAPPDATA%\Programs\Hangar 04`), bez uprawnień administratora,
 z ikoną w menu Start i opcjonalnie na pulpicie. Odinstalowanie: Ustawienia → Aplikacje → HANGAR 04.
 
