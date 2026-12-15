@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "notes": "Bohater animowany w 8 kierunkach (widok wg kursora), bieg i cofanie w każdym kierunku.",
+  "version": "1.1.0",
+  "notes": "Proceduralne lotnisko, nowi przeciwnicy i bossowie, zapis misji",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.0.1/Hangar04.pck",
-    "sha256": "eedf11e9e77b2b11d9cb93aa974f6bbe9c249aae79ce4a23ef54a01fc85d2c8b",
-    "size": 9235152
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/1.1.0/Hangar04.pck",
+    "sha256": "eba2323cfacca3cd4eff9ec8dd287fb32645e874c3b82dcdabd1c08b3c27d489",
+    "size": 17967936
   }
 }
