@@ -1,10 +1,10 @@
 {
-  "version": "4.3.0",
-  "notes": "v0.4.3 BLACKSITE: nowy radar w prawym górnym rogu (naprawa pustej minimapy), 6 zdarzeń opcjonalnych i 6 usług na lotnisku, karta celu z nagrodą, dodatkowa karta przy awansie, mapa M z usługami i legendą.",
+  "version": "4.4.0",
+  "notes": "v0.4.4 NEMESIS: elity Ogar, Przekaźnik i Zapora z czytelnymi wzorami zagrożeń, warianty bossów Zwrotnica i Fala (po odblokowaniu Igi / Marka), dossier ZAGROŻENIA NEMESIS.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.3.0/Hangar04.pck",
-    "sha256": "b238d1418c438575d75dc4c3aedbdc8d7af92e135df536a12878e3627e4dc102",
-    "size": 93158576
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.4.0/Hangar04.pck",
+    "sha256": "29c096249c3fb907c5e3e1996d8e790bc475691600e7f2364ae4cc945ba8d8a5",
+    "size": 93198592
   }
 }
