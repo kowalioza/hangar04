@@ -1,9 +1,9 @@
 {
-  "version": "3.0.2",
-  "notes": "ARSENAL 0.3.2: znacznie więcej przeciwników naraz (grupy), stanie w miejscu w akcie 1 nie jest już bezpieczne",
+  "version": "4.0.0",
+  "notes": "v0.4.0 EXTRACTION • Ostatni lot: operacja z odprawą, celami, trzema bossami i ewakuacją Lotem 04, nagrody profilu (KR, PD, PS, DW), trudność rosnąca od poziomu 6 (więcej przeciwników atakujących naraz).",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/3.0.2/Hangar04.pck",
-    "sha256": "42db01311cfc67a3c4a354b91f429447b33ab5548cb9453c0e8041ea0bd5ff2b",
-    "size": 58424720
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.0.0/Hangar04.pck",
+    "sha256": "c0ddcebb8017d103f3398b2dd43f740a637fee02782c3632dcaa524d456ff8da",
+    "size": 61797216
   }
 }
