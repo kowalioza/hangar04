@@ -1,9 +1,9 @@
 {
-  "version": "4.1.0",
-  "notes": "v0.4.1 OVERWHELMED: jedna trudność, trzy postaci (Zbigniew, Iga, Marek), tłum do 280 wrogów, salwy bossów, rangi do VIII i ewolucja IX, nowe modele wrogów i sygnały zapowiedzi.",
+  "version": "4.1.1",
+  "notes": "v0.4.1.1: 4 razy więcej przeciwników (tempo wejść, hordy i limity do 280 żywych), naprawa PD na poziomie 26.",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.1.0/Hangar04.pck",
-    "sha256": "fb42e615a8ca2d1ff19bf8d5bc5c78855fa33284acf4bf1699aa72e5788a3c80",
-    "size": 68597280
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.1.1/Hangar04.pck",
+    "sha256": "109afc5d6192932cc9fa8cc69fa7d362cf06ff5d119f660b6953bc0841b70838",
+    "size": 68602880
   }
 }
