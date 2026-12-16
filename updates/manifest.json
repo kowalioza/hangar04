@@ -1,9 +1,9 @@
 {
-  "version": "3.0.1",
-  "notes": "ARSENAL 0.3.1: trudniej (unik 5,2 s, więcej przeciwników, kilku atakujących naraz), skala świata 1,80 m, nowe otoczenie, deszcz i oświetlenie",
+  "version": "3.0.2",
+  "notes": "ARSENAL 0.3.2: znacznie więcej przeciwników naraz (grupy), stanie w miejscu w akcie 1 nie jest już bezpieczne",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/3.0.1/Hangar04.pck",
-    "sha256": "25ffea8364f5a89b182b3ada059de0b2915f1495c5be78927f6de7812fc4e844",
-    "size": 58421456
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/3.0.2/Hangar04.pck",
+    "sha256": "42db01311cfc67a3c4a354b91f429447b33ab5548cb9453c0e8041ea0bd5ff2b",
+    "size": 58424720
   }
 }
