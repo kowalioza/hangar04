@@ -1,9 +1,18 @@
 {
-  "version": "4.1.1",
-  "notes": "v0.4.1.1: 4 razy więcej przeciwników (tempo wejść, hordy i limity do 280 żywych), naprawa PD na poziomie 26.",
+  "version": "4.2.0",
+  "notes": "v0.4.2 SPECIALIST: kariera, drzewko, mistrzostwo, Witold, Natalia, raport misji; efekty ataków AFTERGLOW; tło dźwiękowe Mokry beton; aktualizacje z gry na Windows i macOS.",
+  "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.1.1/Hangar04.pck",
-    "sha256": "109afc5d6192932cc9fa8cc69fa7d362cf06ff5d119f660b6953bc0841b70838",
-    "size": 68602880
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.2.0/Hangar04.pck",
+    "sha256": "038ae4a1e7469798a0d4ae14adebec5e24d8a2b4504d66bc58990ea9cbc73e9d",
+    "size": 91946304
+  },
+  "app_macos": {
+    "parts": [
+      "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.2.0/Hangar04_macOS.zip.000",
+      "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.2.0/Hangar04_macOS.zip.001"
+    ],
+    "sha256": "81a19f27291ebba6f1dec1167b7730a5f061282b3fb3f208329967b4eace88f4",
+    "size": 142714172
   }
 }
