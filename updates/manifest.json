@@ -1,9 +1,9 @@
 {
-  "version": "4.0.0",
-  "notes": "v0.4.0 EXTRACTION • Ostatni lot: operacja z odprawą, celami, trzema bossami i ewakuacją Lotem 04, nagrody profilu (KR, PD, PS, DW), trudność rosnąca od poziomu 6 (więcej przeciwników atakujących naraz).",
+  "version": "4.1.0",
+  "notes": "v0.4.1 OVERWHELMED: jedna trudność, trzy postaci (Zbigniew, Iga, Marek), tłum do 280 wrogów, salwy bossów, rangi do VIII i ewolucja IX, nowe modele wrogów i sygnały zapowiedzi.",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.0.0/Hangar04.pck",
-    "sha256": "c0ddcebb8017d103f3398b2dd43f740a637fee02782c3632dcaa524d456ff8da",
-    "size": 61797216
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.1.0/Hangar04.pck",
+    "sha256": "fb42e615a8ca2d1ff19bf8d5bc5c78855fa33284acf4bf1699aa72e5788a3c80",
+    "size": 68597280
   }
 }
