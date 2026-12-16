@@ -1,10 +1,10 @@
 {
-  "version": "4.2.1",
-  "notes": "v0.4.2.1: nowe zasady specjalizacji – do 20 aktywnych talentów, pary do wyboru, progi 0/2/4/6, dymki talentów, potwierdzanie zamian i resetu. Postęp kariery zostaje.",
+  "version": "4.3.0",
+  "notes": "v0.4.3 BLACKSITE: nowy radar w prawym górnym rogu (naprawa pustej minimapy), 6 zdarzeń opcjonalnych i 6 usług na lotnisku, karta celu z nagrodą, dodatkowa karta przy awansie, mapa M z usługami i legendą.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.2.1/Hangar04.pck",
-    "sha256": "ddc409486ba6fed6e2bb3423c9918f5fd2fe212b1c9acff23404c0c5e02689e9",
-    "size": 91963264
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.3.0/Hangar04.pck",
+    "sha256": "b238d1418c438575d75dc4c3aedbdc8d7af92e135df536a12878e3627e4dc102",
+    "size": 93158576
   }
 }
