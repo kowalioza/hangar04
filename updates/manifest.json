@@ -1,10 +1,10 @@
 {
-  "version": "4.8.2",
-  "notes": "v0.4.8.2 KURSOR • Agent patrzy w stronę celownika także podczas biegu i uniku. Broń samoczynnie namierzająca cele może strzelać za plecy bez obracania postaci.",
+  "version": "4.8.3",
+  "notes": "v0.4.8.3 TRANSMISJA\nNowy prolog przy uruchomieniu gry.\nPrzytrzymaj Esc lub spację, aby go pominąć.\nNowe głosy, 17 meldunków i wrota bez okien.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.2/Hangar04.pck",
-    "sha256": "1926a57858e4baa64f8c8061cba73c8e196c900899e8cd01c10752cb49c6e3b1",
-    "size": 93427936
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.3/Hangar04.pck",
+    "sha256": "ba2b09fd65c74c999409e76b5b452fca08436e1c31d2febf35c3f66d492ad53c",
+    "size": 84685568
   }
 }
