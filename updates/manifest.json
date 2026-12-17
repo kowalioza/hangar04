@@ -1,10 +1,10 @@
 {
-  "version": "4.7.1",
-  "notes": "v0.4.7.1 AIRFIELD • Nowe układy lotniska, cele przy właściwych wejściach, poprawione kolizje i nawigacja. Rozpoczęte misje zachowują mapę.",
+  "version": "4.7.2",
+  "notes": "v0.4.7.2 GUIDE • Oznaczone miejsca interakcji, cel i skutek działania, płynniejszy ruch agenta i kamery.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.1/Hangar04.pck",
-    "sha256": "e44ddf87d4dfd56af87d10c9fde150b02c03e7876970148bc7b0a5f2c4381049",
-    "size": 100988528
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.2/Hangar04.pck",
+    "sha256": "141a48c11ba62521fce53089c9a094b1e8cf252e3870b902b5d811aa504f77e3",
+    "size": 100998512
   }
 }
