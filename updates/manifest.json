@@ -1,10 +1,10 @@
 {
-  "version": "5.1.0",
-  "notes": "v0.5.1 RÓJ\nĆma z eskadrą do pięciu dronów.\nŻar, Jeż i Zasieki do walki z grupami.\nWir, Kotwa i Osa na pojedyncze cele.",
+  "version": "5.2.0",
+  "notes": "v0.5.2 OBSADA\nNowe postacie, animacje i modele broni.\nTylko bossowie są więksi od agentów.\nŻywa kwatera i poprawione menu TAB.\nWacław i Barbara zachowują postępy.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.1.0/Hangar04.pck",
-    "sha256": "0d9f5aa0c38ad7bb36eb156b9916e7ed24b61b03f2315310788b1149c9f60449",
-    "size": 101887184
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.2.0/Hangar04.pck",
+    "sha256": "8d2cc6fc70c86bf90616673bf27d8bdcd43d776fc88353c8ec2cbfb6f48e3e38",
+    "size": 103324528
   }
 }
