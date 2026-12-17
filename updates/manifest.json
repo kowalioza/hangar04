@@ -1,10 +1,10 @@
 {
-  "version": "4.7.2",
-  "notes": "v0.4.7.2 GUIDE • Oznaczone miejsca interakcji, cel i skutek działania, płynniejszy ruch agenta i kamery.",
+  "version": "4.7.3",
+  "notes": "v0.4.7.3 PRESSURE • Trudniejsze późne fale, dokładniejsze premie broni, ostrzeżenia przed hordami i czytelniejszy HUD.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.2/Hangar04.pck",
-    "sha256": "141a48c11ba62521fce53089c9a094b1e8cf252e3870b902b5d811aa504f77e3",
-    "size": 100998512
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.3/Hangar04.pck",
+    "sha256": "202c4794e04ff9ab30470b02e9deafb10f6ca4b115c8040c11d39e4e6f73855d",
+    "size": 101001664
   }
 }
