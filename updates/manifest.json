@@ -1,10 +1,10 @@
 {
-  "version": "4.4.0",
-  "notes": "v0.4.4 NEMESIS: elity Ogar, Przekaźnik i Zapora z czytelnymi wzorami zagrożeń, warianty bossów Zwrotnica i Fala (po odblokowaniu Igi / Marka), dossier ZAGROŻENIA NEMESIS.",
+  "version": "4.5.0",
+  "notes": "v0.4.5 MOKRY ASFALT: nowe rysowane sylwetki 15 przeciwników z pełną animacją, zapowiedzi ataków na asfalcie (pękanie, ładunki, olej, tory, pierścień, brama), smugi salw, wskazówki zagrożeń.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.4.0/Hangar04.pck",
-    "sha256": "29c096249c3fb907c5e3e1996d8e790bc475691600e7f2364ae4cc945ba8d8a5",
-    "size": 93198592
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.5.0/Hangar04.pck",
+    "sha256": "1257a6e06bc8cdb2a9e1825c5d7a8b1ddb108d958b4f9cf31e8f22ddbe2cd88e",
+    "size": 94215104
   }
 }
