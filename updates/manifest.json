@@ -1,10 +1,10 @@
 {
-  "version": "5.2.1",
-  "notes": "v0.5.2.1 CHWYT\nWalka i strzelnica mają osobne animacje rąk.\nDłonie agentów podążają za uchwytami broni.\nNowe modele sprzętu obu stron, wspólny styl z mundurami.\nW kwaterze pozostaje swobodna poza.",
+  "version": "5.2.2",
+  "notes": "v0.5.2.2 KONTRAKTY\nW Centrum Dowodzenia znajdziesz warunki każdego kontraktu i odznakę za jego wykonanie. Mapa pokazuje postęp i czas do wezwania lotu. Na lądowisku zobaczysz ostrzeżenie przed zbyt wczesnym wezwaniem. Raport wyjaśnia wynik. Poprawiliśmy płynność walki z hordami, deszczu, mapy i kwatery.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.2.1/Hangar04.pck",
-    "sha256": "37db3fe99c3e2e576121e885123839e2ad1eaf92fee602d0ad90c3399de1a0ef",
-    "size": 103283584
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.2.2/Hangar04.pck",
+    "sha256": "d09b4bf1a471d2ca10515c325a673df4d9eeddf5dcb5f5ea69d7fb3ab6e827e4",
+    "size": 103300736
   }
 }
