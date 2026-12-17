@@ -1,10 +1,10 @@
 {
-  "version": "4.7.0",
-  "notes": "v0.4.7 POLISH • Nowy wybór agenta, czytelniejsze opisy i mapa, poprawione animacje, efekty i talent S07.",
+  "version": "4.7.1",
+  "notes": "v0.4.7.1 AIRFIELD • Nowe układy lotniska, cele przy właściwych wejściach, poprawione kolizje i nawigacja. Rozpoczęte misje zachowują mapę.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.0/Hangar04.pck",
-    "sha256": "27a2e3160063104b2b4739dc85bc921003f71fcf8b596bb7e0465f04e028f98d",
-    "size": 100978336
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.1/Hangar04.pck",
+    "sha256": "e44ddf87d4dfd56af87d10c9fde150b02c03e7876970148bc7b0a5f2c4381049",
+    "size": 100988528
   }
 }
