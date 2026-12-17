@@ -1,10 +1,10 @@
 {
-  "version": "4.9.0",
-  "notes": "v0.4.9 PŁYTA\nRaport broni i obrażenia nad wrogami.\nOdnowione lotnisko i 12 nowych obiektów.\nAnimowany ratownik w zadaniu „Sygnał SOS”.",
+  "version": "4.9.1",
+  "notes": "v0.4.9.1 KOMPAS\nESC cofa bez awarii w menu.\nPoprawione nazwy ewolucji 18 broni.\nSpójne kolory na mapie i radarze.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.9.0/Hangar04.pck",
-    "sha256": "d04815491385d0b82c6bcce001699fe13d293d82c5a60e6cb672a594cd6d2d6d",
-    "size": 95579696
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.9.1/Hangar04.pck",
+    "sha256": "a7353c2514f932bc8ad7569c44e62f2c664b4dfd89ff2d82ed8363d9db81e169",
+    "size": 95590560
   }
 }
