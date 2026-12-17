@@ -1,10 +1,10 @@
 {
-  "version": "4.6.0",
-  "notes": "v0.4.6 SIGNATURE • Nowe efekty 12 modułów, zdolności i uniku. Pauza z ustawieniami, sterowaniem i zapisem przed wyjściem. Poprawiona animacja biegu przeciwników przy wysokim FPS.",
+  "version": "4.7.0",
+  "notes": "v0.4.7 POLISH • Nowy wybór agenta, czytelniejsze opisy i mapa, poprawione animacje, efekty i talent S07.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.6.0/Hangar04.pck",
-    "sha256": "c42896579fcc76e9412c81948f3314e738bb2806275eb8c9b26872d3def2196e",
-    "size": 100948704
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.0/Hangar04.pck",
+    "sha256": "27a2e3160063104b2b4739dc85bc921003f71fcf8b596bb7e0465f04e028f98d",
+    "size": 100978336
   }
 }
