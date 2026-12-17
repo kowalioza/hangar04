@@ -1,10 +1,10 @@
 {
-  "version": "4.9.1",
-  "notes": "v0.4.9.1 KOMPAS\nESC cofa bez awarii w menu.\nPoprawione nazwy ewolucji 18 broni.\nSpójne kolory na mapie i radarze.",
+  "version": "5.0.0",
+  "notes": "v0.5.0 HEADQUARTERS\nKwatera z ośmioma stanowiskami.\nStrzelnica, zestawy i plany uzbrojenia.\nKontrakty honorowe i archiwum misji.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.9.1/Hangar04.pck",
-    "sha256": "a7353c2514f932bc8ad7569c44e62f2c664b4dfd89ff2d82ed8363d9db81e169",
-    "size": 95590560
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.0.0/Hangar04.pck",
+    "sha256": "90e3cc5bd229e4b8ce3f6e66709e4b976df08d578136d3f515c61af684f64e4e",
+    "size": 100892432
   }
 }
