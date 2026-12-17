@@ -1,10 +1,10 @@
 {
-  "version": "5.0.0",
-  "notes": "v0.5.0 HEADQUARTERS\nKwatera z ośmioma stanowiskami.\nStrzelnica, zestawy i plany uzbrojenia.\nKontrakty honorowe i archiwum misji.",
+  "version": "5.1.0",
+  "notes": "v0.5.1 RÓJ\nĆma z eskadrą do pięciu dronów.\nŻar, Jeż i Zasieki do walki z grupami.\nWir, Kotwa i Osa na pojedyncze cele.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.0.0/Hangar04.pck",
-    "sha256": "90e3cc5bd229e4b8ce3f6e66709e4b976df08d578136d3f515c61af684f64e4e",
-    "size": 100892432
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.1.0/Hangar04.pck",
+    "sha256": "0d9f5aa0c38ad7bb36eb156b9916e7ed24b61b03f2315310788b1149c9f60449",
+    "size": 101887184
   }
 }
