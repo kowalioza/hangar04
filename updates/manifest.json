@@ -1,10 +1,10 @@
 {
-  "version": "4.8.1",
-  "notes": "v0.4.8.1 KONTAKT • Czytelne ataki wrogów, nowa oprawa lotniska i ewakuacji, balans broni oraz posiłków przy bossach.",
+  "version": "4.8.2",
+  "notes": "v0.4.8.2 KURSOR • Agent patrzy w stronę celownika także podczas biegu i uniku. Broń samoczynnie namierzająca cele może strzelać za plecy bez obracania postaci.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.1/Hangar04.pck",
-    "sha256": "92a87a1ad983ed4db1256d297905031c0a1378827facb2527ff7e8f12bf7e285",
-    "size": 93427904
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.2/Hangar04.pck",
+    "sha256": "1926a57858e4baa64f8c8061cba73c8e196c900899e8cd01c10752cb49c6e3b1",
+    "size": 93427936
   }
 }
