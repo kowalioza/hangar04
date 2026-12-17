@@ -1,10 +1,10 @@
 {
-  "version": "4.8.0",
-  "notes": "v0.4.8 ARSENAŁ • Sześć nowych broni i 12 przebudowanych. Pociski, osłony, sprzęt w terenie, nowe dźwięki i czytelniejsze karty.",
+  "version": "4.8.1",
+  "notes": "v0.4.8.1 KONTAKT • Czytelne ataki wrogów, nowa oprawa lotniska i ewakuacji, balans broni oraz posiłków przy bossach.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.0/Hangar04.pck",
-    "sha256": "908822b817bb6617b09a886dd36cabf9a15cc416a2357fe8e8c5c07ec9e8fc5c",
-    "size": 94606016
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.1/Hangar04.pck",
+    "sha256": "92a87a1ad983ed4db1256d297905031c0a1378827facb2527ff7e8f12bf7e285",
+    "size": 93427904
   }
 }
