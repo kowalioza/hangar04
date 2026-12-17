@@ -1,10 +1,10 @@
 {
-  "version": "4.7.3",
-  "notes": "v0.4.7.3 PRESSURE • Trudniejsze późne fale, dokładniejsze premie broni, ostrzeżenia przed hordami i czytelniejszy HUD.",
+  "version": "4.8.0",
+  "notes": "v0.4.8 ARSENAŁ • Sześć nowych broni i 12 przebudowanych. Pociski, osłony, sprzęt w terenie, nowe dźwięki i czytelniejsze karty.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.7.3/Hangar04.pck",
-    "sha256": "202c4794e04ff9ab30470b02e9deafb10f6ca4b115c8040c11d39e4e6f73855d",
-    "size": 101001664
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.0/Hangar04.pck",
+    "sha256": "908822b817bb6617b09a886dd36cabf9a15cc416a2357fe8e8c5c07ec9e8fc5c",
+    "size": 94606016
   }
 }
