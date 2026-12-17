@@ -1,10 +1,10 @@
 {
-  "version": "4.8.3",
-  "notes": "v0.4.8.3 TRANSMISJA\nNowy prolog przy uruchomieniu gry.\nPrzytrzymaj Esc lub spację, aby go pominąć.\nNowe głosy, 17 meldunków i wrota bez okien.",
+  "version": "4.9.0",
+  "notes": "v0.4.9 PŁYTA\nRaport broni i obrażenia nad wrogami.\nOdnowione lotnisko i 12 nowych obiektów.\nAnimowany ratownik w zadaniu „Sygnał SOS”.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.8.3/Hangar04.pck",
-    "sha256": "ba2b09fd65c74c999409e76b5b452fca08436e1c31d2febf35c3f66d492ad53c",
-    "size": 84685568
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/4.9.0/Hangar04.pck",
+    "sha256": "d04815491385d0b82c6bcce001699fe13d293d82c5a60e6cb672a594cd6d2d6d",
+    "size": 95579696
   }
 }
