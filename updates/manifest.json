@@ -1,10 +1,10 @@
 {
-  "version": "5.3.6",
-  "notes": "v0.5.3.6 ZAOPATRZENIE\nKarty talentów pokazują zmianę statystyk i pasujące pary. Synergie broni widać po ich zdobyciu. I, potem T otwiera przegląd talentów. Kopia sprzętu ulepsza go w tym samym miejscu. Refleks znika z losowania przy limicie uniku. Raport pokazuje sprawcę, atak i utracone PŻ.",
+  "version": "5.3.7",
+  "notes": "v0.5.3.7  ZAOPATRZENIE\nNowy system aktualizacji obsługuje większe paczki gry. Przy kolejnych wydaniach pobieranie będzie można wznowić po przerwie. Zainstaluj tę wersję, aby odbierać następne aktualizacje w grze.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.6/Hangar04.pck",
-    "sha256": "1f2c9a5c78bac70d77c6e03a808794132f4ea0e6cf0e67035544c6fd11334485",
-    "size": 104651808
+    "url": "https://github.com/kowalioza/hangar04/releases/download/v5.3.7/Hangar04.pck",
+    "sha256": "0c6c17c991a25f21bc57046c9f82a1c122d27837620a11e451b86b5513e2ca3e",
+    "size": 104661248
   }
 }
