@@ -1,10 +1,10 @@
 {
-  "version": "5.3.4",
-  "notes": "v0.5.3.4 ZAOPATRZENIE\nBony wypadają rzadziej. Każdy pokonany wróg ma osobną szansę na pakiet 5, 10, 15 lub 25 bonów. Nawet boss może nie zostawić bonów. Wejdź na żółty pakiet (B), aby go zebrać. Ceny skrzyń i szanse na torby ze sprzętem pozostają bez zmian.",
+  "version": "5.3.5",
+  "notes": "v0.5.3.5 ZAOPATRZENIE\nPorównaj statystyki agentów przed misją. Pod I sprawdzisz aktualne wartości. Częściej znajdziesz małe pakiety bonów. Awans poczeka na zakończenie interakcji. Po zdobyciu synergii cała gra zwolni na 3,6 sekundy.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.4/Hangar04.pck",
-    "sha256": "3997cb465c464cb711001110cfdcc36cbbd8f8a8c7232e58d08059a9ac449919",
-    "size": 104627392
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.5/Hangar04.pck",
+    "sha256": "128d0b8b29dfedba8d8c9da1be043b788d27ea6b879adde5c620d6e04eba4d81",
+    "size": 104634944
   }
 }
