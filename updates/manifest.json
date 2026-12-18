@@ -1,10 +1,10 @@
 {
-  "version": "5.3.3",
-  "notes": "v0.5.3.3 ZAOPATRZENIE\nKażda eliminacja może zostawić losowy łup. Wejdź na żółty bon (B) lub torbę (T), aby je zebrać. Przy skrzyni (S) naciśnij E. Na mapie M / Tab klawisz G zmienia widok. Każdy agent ma teraz głos dopasowany do postaci.",
+  "version": "5.3.4",
+  "notes": "v0.5.3.4 ZAOPATRZENIE\nBony wypadają rzadziej. Każdy pokonany wróg ma osobną szansę na pakiet 5, 10, 15 lub 25 bonów. Nawet boss może nie zostawić bonów. Wejdź na żółty pakiet (B), aby go zebrać. Ceny skrzyń i szanse na torby ze sprzętem pozostają bez zmian.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.3/Hangar04.pck",
-    "sha256": "6c5895c9d9e76c785de5a254ffd1609ee9bf9318d80cf46ddc259cc7753f2fae",
-    "size": 104627040
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.4/Hangar04.pck",
+    "sha256": "3997cb465c464cb711001110cfdcc36cbbd8f8a8c7232e58d08059a9ac449919",
+    "size": 104627392
   }
 }
