@@ -8,49 +8,49 @@
     "size": 104661248
   },
   "latest": {
-    "version": "6.0.0",
-    "notes": "v0.6.0.0  BLACK PORT\nWywieź raport 04 z lotniska, by otworzyć Terminal 7. W porcie czeka pięciu bossów, 10 nowych broni i 10 przedmiotów. Zmiany obejmują też agentów, specjalizacje, mapę i opisy sprzętu.",
+    "version": "6.0.1",
+    "notes": "v0.6.0.1  BLACK PORT\nW Terminalu 7 słychać mniej odgłosów przeciwników. Zachowano ostrzeżenia i dźwięki otoczenia. Skrzynie za bony pojawiają się w widocznych miejscach z bezpiecznym dojściem, także po wznowieniu misji.",
     "engine": "4.3",
     "pck": {
       "parts": [
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.000",
-          "sha256": "1cb550d4a615165bf9af1d5af1e3c2d712987c79718353e2e43d616469403071",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.000",
+          "sha256": "7e8721242c107f01b3ff56cd9e1d739518e4a280e691ef7b481e3e3034f35273",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.001",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.001",
           "sha256": "292630f72980eff78f199d9f0a210a29dd991928324b07e200707208fb288262",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.002",
-          "sha256": "5203d85262c8a177bf4ec0acfdac25552cb72d0b597cb79a1f9c47771d90feb5",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.002",
+          "sha256": "24016e122e3711334b5f2340dc95f6ecaf09c7c2299257ee4581bfc99cbec15e",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.003",
-          "sha256": "dd3038fc38108f343cc3205610723aa053423194874d78ed9205c87c939b998d",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.003",
+          "sha256": "074575ba1227202a437790d46a7facd3869c8f962720036158d72b2125720531",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.004",
-          "sha256": "657577301d98471b37955dea24017f77312b4477b4bc622104cf7dc05b4991b4",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.004",
+          "sha256": "af246a7baede31d1024b9d96fad57bc75ac4e7280eede51b840d0ab4b32e3d36",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.005",
-          "sha256": "e7f30234044d7c41367fe4c88fc11766a283c97614573efb32ef235a845b9072",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.005",
+          "sha256": "7a32a7c2366c215c162466cdfa24dbdbca540e159be2b254ef3ffec668252043",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.006",
-          "sha256": "1cc68d1561518efec835ddf84c53857ae1b84247c2907fe4db2f0173ec6bb4dc",
-          "size": 1475152
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.1/Hangar04.pck.006",
+          "sha256": "4601504215ba2136f6be8dd431ca84ed9eb48015ea3a90b373680fbfa92209a8",
+          "size": 1478064
         }
       ],
-      "sha256": "f6036a9b79cd663301c57f17afee7480c5eaf56ffbfdd6769f07c241ec433d56",
-      "size": 202801744
+      "sha256": "afb9650e435772286bc42e9645fa5b6d2f9903557cb617a62a0ba83e8e003125",
+      "size": 202804656
     }
   }
 }
