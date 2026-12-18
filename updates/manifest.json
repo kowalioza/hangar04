@@ -6,5 +6,51 @@
     "url": "https://github.com/kowalioza/hangar04/releases/download/v5.3.7/Hangar04.pck",
     "sha256": "0c6c17c991a25f21bc57046c9f82a1c122d27837620a11e451b86b5513e2ca3e",
     "size": 104661248
+  },
+  "latest": {
+    "version": "6.0.0",
+    "notes": "v0.6.0.0  BLACK PORT\nWywieź raport 04 z lotniska, by otworzyć Terminal 7. W porcie czeka pięciu bossów, 10 nowych broni i 10 przedmiotów. Zmiany obejmują też agentów, specjalizacje, mapę i opisy sprzętu.",
+    "engine": "4.3",
+    "pck": {
+      "parts": [
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.000",
+          "sha256": "1cb550d4a615165bf9af1d5af1e3c2d712987c79718353e2e43d616469403071",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.001",
+          "sha256": "292630f72980eff78f199d9f0a210a29dd991928324b07e200707208fb288262",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.002",
+          "sha256": "5203d85262c8a177bf4ec0acfdac25552cb72d0b597cb79a1f9c47771d90feb5",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.003",
+          "sha256": "dd3038fc38108f343cc3205610723aa053423194874d78ed9205c87c939b998d",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.004",
+          "sha256": "657577301d98471b37955dea24017f77312b4477b4bc622104cf7dc05b4991b4",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.005",
+          "sha256": "e7f30234044d7c41367fe4c88fc11766a283c97614573efb32ef235a845b9072",
+          "size": 33554432
+        },
+        {
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.0.0/Hangar04.pck.006",
+          "sha256": "1cc68d1561518efec835ddf84c53857ae1b84247c2907fe4db2f0173ec6bb4dc",
+          "size": 1475152
+        }
+      ],
+      "sha256": "f6036a9b79cd663301c57f17afee7480c5eaf56ffbfdd6769f07c241ec433d56",
+      "size": 202801744
+    }
   }
 }
