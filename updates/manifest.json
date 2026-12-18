@@ -1,10 +1,10 @@
 {
-  "version": "5.3.5",
-  "notes": "v0.5.3.5 ZAOPATRZENIE\nPorównaj statystyki agentów przed misją. Pod I sprawdzisz aktualne wartości. Częściej znajdziesz małe pakiety bonów. Awans poczeka na zakończenie interakcji. Po zdobyciu synergii cała gra zwolni na 3,6 sekundy.",
+  "version": "5.3.6",
+  "notes": "v0.5.3.6 ZAOPATRZENIE\nKarty talentów pokazują zmianę statystyk i pasujące pary. Synergie broni widać po ich zdobyciu. I, potem T otwiera przegląd talentów. Kopia sprzętu ulepsza go w tym samym miejscu. Refleks znika z losowania przy limicie uniku. Raport pokazuje sprawcę, atak i utracone PŻ.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.5/Hangar04.pck",
-    "sha256": "128d0b8b29dfedba8d8c9da1be043b788d27ea6b879adde5c620d6e04eba4d81",
-    "size": 104634944
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.6/Hangar04.pck",
+    "sha256": "1f2c9a5c78bac70d77c6e03a808794132f4ea0e6cf0e67035544c6fd11334485",
+    "size": 104651808
   }
 }
