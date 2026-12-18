@@ -8,49 +8,49 @@
     "size": 104661248
   },
   "latest": {
-    "version": "6.1.0",
-    "notes": "v0.6.1.0  DUEL\nPojedynki 1 na 1 na obu mapach. Oddział wycofuje się 10 s przed walką. Każdy z 8 bossów ma 3 fazy i 6 ataków. Obserwuj zamach i wskazówki pod paskiem PŻ. Po zwycięstwie wybierz nagrodę ze skrzyni dowódcy.",
+    "version": "6.2.0",
+    "notes": "v0.6.2.0  DUEL 2.0\nNa lotnisku i w Terminalu 7 każdy z ośmiu bossów ma celowany strzał oraz własny finał przy 25% PŻ. Dowódcy szybciej ścigają agenta, skracają przerwy i reagują na powtarzane uniki. Po błysku broni zejdź z linii strzału. Bosman strzela szybkim harpunem, a od drugiej fazy potrafi ponowić ostrzał. Uważaj na rozrzut drugiej salwy i powracającą kotwicę. Nowe animacje broni, odłamki, cienie ładunków i podpowiedzi pokazują, kiedy zmienić kierunek.",
     "engine": "4.3",
     "pck": {
       "parts": [
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.000",
-          "sha256": "420a232487963ad52ae06a2bf417385c76103255b30807b2a8892cf82d394b64",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.000",
+          "sha256": "b146cf59fe40d1f2c5e4c8e3f871b89d78d79e2518c1e5358d0f099fdc1943b3",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.001",
-          "sha256": "8ba92e034c8749defcb45be11d75358c76626773b9617283d4d1245c7b8426f8",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.001",
+          "sha256": "dc6cc9599eded292696190aa3faefe4fc0a3b2b22d9caa12ab71fc4fc3f8df25",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.002",
-          "sha256": "9dbf109a734f0bbdb653be31f68c950a36b6cb1aba7bfeb4060c39612c633c66",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.002",
+          "sha256": "33426a5717ccdc47ffdc5b352f729bb64a7bea9b5fbd60c0d89b83ebc7be5406",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.003",
-          "sha256": "9defdb5acc4b4abf01c1dae6c1ef3710a090331182fd4025de6e3c7d3187b246",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.003",
+          "sha256": "454d2b117728ddd1e65356e5d27212c7340a0e0f6c80d0178d437a131dc3e977",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.004",
-          "sha256": "4d53ce76813dcbf17e87beda065a60ca0ed6d7c030f787dc5713e83723ce7794",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.004",
+          "sha256": "887167d70e7a6d3b4e4185d609eb045d7582fd8d7c1ac3e9cb03a5e614c4162b",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.005",
-          "sha256": "a4c8cd0f57033e9e729be87251f90412a7a10a4c1dfcc5d7e8904447d31710f7",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.005",
+          "sha256": "24ab272ded150982847d202273f863ea40478882b920f2c561a0c993c9334466",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.1.0/Hangar04.pck.006",
-          "sha256": "b16a2cd7b99b082d1f19f2c44bf393bfc10b1ffdbd5439821e0d4c6afe7c92ce",
-          "size": 2371600
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.006",
+          "sha256": "ba55326f6b1304e32474e1d65067892da5d8d38b72529ec42ee43d5302e8add9",
+          "size": 2393664
         }
       ],
-      "sha256": "cb1cf3605b2372fceacca5ce281c5c3d85ed33f4e94a569ef8f45eb4b31347b8",
-      "size": 203698192
+      "sha256": "a910afb76a5776d6430022956c0582c5003da497dd237d14bcf70ed7aff09433",
+      "size": 203720256
     }
   }
 }
