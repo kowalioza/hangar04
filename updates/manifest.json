@@ -1,10 +1,10 @@
 {
-  "version": "5.3.2",
-  "notes": "v0.5.3.2 ZAOPATRZENIE\nKażdy awans w misji wymaga około 15% więcej PD. Progi rosną od 115 do 281 PD. Zapisane postępy i oczekujące wybory kart zostają zachowane.",
+  "version": "5.3.3",
+  "notes": "v0.5.3.3 ZAOPATRZENIE\nKażda eliminacja może zostawić losowy łup. Wejdź na żółty bon (B) lub torbę (T), aby je zebrać. Przy skrzyni (S) naciśnij E. Na mapie M / Tab klawisz G zmienia widok. Każdy agent ma teraz głos dopasowany do postaci.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.2/Hangar04.pck",
-    "sha256": "b6b776046af5634e8d056569a21d5a8de808b9d6724303e37dc129efc8394e67",
-    "size": 104513488
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.3/Hangar04.pck",
+    "sha256": "6c5895c9d9e76c785de5a254ffd1609ee9bf9318d80cf46ddc259cc7753f2fae",
+    "size": 104627040
   }
 }
