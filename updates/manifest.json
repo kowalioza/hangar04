@@ -1,10 +1,10 @@
 {
-  "version": "5.2.3",
-  "notes": "v0.5.2.3 KOMPENDIUM\nW kwaterze sprawdzisz każdą rangę 24 broni od I do VIII, a po odkryciu ewolucji także IX. Karty awansu pokazują efekty wyboru. Uściśliliśmy opisy talentów, mistrzostw, umiejętności, misji, usług i wydarzeń.",
+  "version": "5.3.0",
+  "notes": "v0.5.3.0 ZAOPATRZENIE\nAgent zaczyna z 200 PŻ. Zdobywaj bony za eliminacje, znajdź S na mapie i przytrzymaj E, aby otworzyć skrzynię. W puli jest 14 przedmiotów oraz apteczka. Klawisz I pokazuje statystyki. PD z walki wpadają przy eliminacjach. Liczebność fal rośnie wraz z poziomem agenta.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.2.3/Hangar04.pck",
-    "sha256": "2c4d455035385fb1a3c263276743163d15232e6f50b69a5cd1924e70f585472f",
-    "size": 103313008
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.0/Hangar04.pck",
+    "sha256": "5d2612dfc13ae4eb975155ca21e41e3d06eb25e522ef2b8d94174a91c43d9e23",
+    "size": 104053952
   }
 }
