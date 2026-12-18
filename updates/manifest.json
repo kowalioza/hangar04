@@ -1,10 +1,10 @@
 {
-  "version": "5.3.1",
-  "notes": "v0.5.3.1 ZAOPATRZENIE\nOtwórz skrzynię jednym naciśnięciem E lub Y. Aby pominąć losowanie, przytrzymaj E, A lub przycisk na ekranie przez 0,65 s. X odrzuca nagrodę, a Esc odkłada decyzję. Bony i klasy nagród mają własne dźwięki. Koszt każdego awansu rośnie od 100 do 244 PD.",
+  "version": "5.3.2",
+  "notes": "v0.5.3.2 ZAOPATRZENIE\nKażdy awans w misji wymaga około 15% więcej PD. Progi rosną od 115 do 281 PD. Zapisane postępy i oczekujące wybory kart zostają zachowane.",
   "engine": "4.3",
   "pck": {
-    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.1/Hangar04.pck",
-    "sha256": "f3c3293bee0d525bf47edce0f0b80a8d709f39c6f4e84f301fcb45893567cd9c",
-    "size": 104513536
+    "url": "https://raw.githubusercontent.com/kowalioza/hangar04/main/updates/5.3.2/Hangar04.pck",
+    "sha256": "b6b776046af5634e8d056569a21d5a8de808b9d6724303e37dc129efc8394e67",
+    "size": 104513488
   }
 }
