@@ -8,49 +8,49 @@
     "size": 104661248
   },
   "latest": {
-    "version": "6.2.0",
-    "notes": "v0.6.2.0  DUEL 2.0\nNa lotnisku i w Terminalu 7 każdy z ośmiu bossów ma celowany strzał oraz własny finał przy 25% PŻ. Dowódcy szybciej ścigają agenta, skracają przerwy i reagują na powtarzane uniki. Po błysku broni zejdź z linii strzału. Bosman strzela szybkim harpunem, a od drugiej fazy potrafi ponowić ostrzał. Uważaj na rozrzut drugiej salwy i powracającą kotwicę. Nowe animacje broni, odłamki, cienie ładunków i podpowiedzi pokazują, kiedy zmienić kierunek.",
+    "version": "6.2.1",
+    "notes": "v0.6.2.1  DUEL 2.0 — Szybsze pojedynki. Na lotnisku i w Terminalu 7 dowódcy szybciej doganiają agenta, wcześniej wyprowadzają ataki i krócej odpoczywają. Uważaj zwłaszcza na szarże Bosmana. Z bliska wykonaj unik w bok, gdy błysk broni i zwężenie smugi oznajmią, że boss skończył celować. Po skutecznym przerwaniu ataku masz tyle samo czasu na kontrę co wcześniej.",
     "engine": "4.3",
     "pck": {
       "parts": [
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.000",
-          "sha256": "b146cf59fe40d1f2c5e4c8e3f871b89d78d79e2518c1e5358d0f099fdc1943b3",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.000",
+          "sha256": "3f3e51786ee4c5e3645d6f817cee80654de24360cd6c2b2a9767dd90d23acf1c",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.001",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.001",
           "sha256": "dc6cc9599eded292696190aa3faefe4fc0a3b2b22d9caa12ab71fc4fc3f8df25",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.002",
-          "sha256": "33426a5717ccdc47ffdc5b352f729bb64a7bea9b5fbd60c0d89b83ebc7be5406",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.002",
+          "sha256": "ce57bbdb8c48d2d5be83960245f7bed176a1b3d4a7dcd4527082dc9295b71f3d",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.003",
-          "sha256": "454d2b117728ddd1e65356e5d27212c7340a0e0f6c80d0178d437a131dc3e977",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.003",
+          "sha256": "0c9426affe4bce722c22096c515150547cbbffe8d5e291b42a69b8c79ccd8159",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.004",
-          "sha256": "887167d70e7a6d3b4e4185d609eb045d7582fd8d7c1ac3e9cb03a5e614c4162b",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.004",
+          "sha256": "3ceb4be931550529f5f71bda092a9367e8bc5376e731952efa1578edcc87ae41",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.005",
-          "sha256": "24ab272ded150982847d202273f863ea40478882b920f2c561a0c993c9334466",
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.005",
+          "sha256": "b6fd7c14a01c97263a4315c92435eba055fb9c208c60ac3c4a6a602d2ba7136d",
           "size": 33554432
         },
         {
-          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.0/Hangar04.pck.006",
-          "sha256": "ba55326f6b1304e32474e1d65067892da5d8d38b72529ec42ee43d5302e8add9",
-          "size": 2393664
+          "url": "https://github.com/kowalioza/hangar04/releases/download/v6.2.1/Hangar04.pck.006",
+          "sha256": "7e757ca306d628252fe72a584de8802b01b85d4a6ecff53f79128d0faef8daec",
+          "size": 2394336
         }
       ],
-      "sha256": "a910afb76a5776d6430022956c0582c5003da497dd237d14bcf70ed7aff09433",
-      "size": 203720256
+      "sha256": "f2f09d7124f82b461c2d43a70adbdd2d85e279f01e74ab1281dca24a21f17750",
+      "size": 203720928
     }
   }
 }
